@@ -29,7 +29,7 @@ You decide every handoff. Nothing moves between ChatGPT and Claude unless you cl
 
 ## Install
 
-Download the latest installer from [Releases](https://github.com/AvvaMobile/AvvaMobile.Sidekick/releases):
+Download the latest installer from [Releases](https://github.com/JackMuratYilmaz/Sidekick/releases):
 
 - **macOS** (Apple silicon or Intel): `Avva-Mobile-Sidekick-<version>-arm64.dmg` or `-x64.dmg`
 - **Windows** (x64): `Avva-Mobile-Sidekick-Setup-<version>.exe` (installs for your user only, no admin rights needed)

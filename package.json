@@ -44,13 +44,13 @@
     "react-dom": "^19.3.0"
   },
   "author": "Avva Mobile",
-  "homepage": "https://github.com/AvvaMobile/AvvaMobile.Sidekick",
+  "homepage": "https://github.com/JackMuratYilmaz/Sidekick",
   "repository": {
     "type": "git",
-    "url": "https://github.com/AvvaMobile/AvvaMobile.Sidekick.git"
+    "url": "https://github.com/JackMuratYilmaz/Sidekick.git"
   },
   "bugs": {
-    "url": "https://github.com/AvvaMobile/AvvaMobile.Sidekick/issues"
+    "url": "https://github.com/JackMuratYilmaz/Sidekick/issues"
   },
   "license": "MIT"
 }

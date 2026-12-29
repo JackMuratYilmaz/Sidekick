@@ -248,7 +248,7 @@ export function ProjectSettings({ api, workspaceId, refreshKey, onClose }: Props
             <input
               className="set-input"
               aria-label="GitHub repository"
-              placeholder="AvvaMobile/AvvaMobile.Sidekick"
+              placeholder="JackMuratYilmaz/Sidekick"
               value={repo}
               maxLength={200}
               onChange={(e) => setRepo(e.target.value)}

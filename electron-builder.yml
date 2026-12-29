@@ -34,8 +34,8 @@ publish:
   # Updates are served from this (public) repository's GitHub Releases. CI creates a draft release,
   # both platforms upload into it, then it is published.
   provider: github
-  owner: AvvaMobile
-  repo: AvvaMobile.Sidekick
+  owner: JackMuratYilmaz
+  repo: Sidekick
   releaseType: draft
 
 mac:

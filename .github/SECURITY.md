@@ -8,7 +8,7 @@ Include what you found, the steps to reproduce it, the affected version and plat
 
 ## Supported versions
 
-Only the latest release on [GitHub Releases](https://github.com/AvvaMobile/AvvaMobile.Sidekick/releases) receives security fixes. Installed apps update themselves to it.
+Only the latest release on [GitHub Releases](https://github.com/JackMuratYilmaz/Sidekick/releases) receives security fixes. Installed apps update themselves to it.
 
 ## Scope
 
